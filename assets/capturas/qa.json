@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-26",
+  "version": "2.0 · Edición Revista 3D",
+  "privacidad": "Caso anonimizado; sin nombre de cliente, contactos ni precios",
+  "navegador": "Microsoft Edge 159.0.4402.78 headless con GPU · CDP",
+  "url_publicada": "https://mrcastillof.github.io/edificio-vivo-3d-revista/",
+  "verificacion_estatica": { "comando": "npm run verify", "checks_ok": 104, "fallos": 0 },
+  "qa_funcional": {
+    "ok": true, "checks_ok": 24, "checks_total": 24, "fallos": 0,
+    "errores_js": 0, "errores_consola": 0, "peticiones_fallidas": 0,
+    "viewport_escritorio": "1440x900", "viewport_movil": "390x844",
+    "floors": 4, "stages": 6, "bom_rows": 9,
+    "network": { "nodes": 17, "aps": 9, "accessFlows": 9, "backbone": 4 },
+    "interacciones": ["seleccion de piso por clic real", "slider de separacion", "toggle Capa de red", "toggle Flujos de datos", "toggle Fachada de vidrio", "teclado 6", "Escape reset", "modal BOM abrir/cerrar", "hotspot MDF", "autoplay avanza", "pausa detiene", "movil sin scroll horizontal"],
+    "recursos_remotos": 0,
+    "fuentes_locales": "Bricolage Grotesque + Instrument Serif + Atkinson Hyperlegible Next, WOFF2 servidos localmente"
+  },
+  "responsive": {
+    "viewports_probados": ["1440x900", "1280x800", "1024x768", "768x1024", "390x844", "320x700"],
+    "overflow_horizontal": false, "titular_recortado": false,
+    "notas": "<=900: una columna, viewport primero; 901-1120: dos columnas y scroll de pagina; >1120 y altura <=860: scroll vertical para no recortar controles"
+  },
+  "contraste_AA": {
+    "ink_sobre_papel": 13.67, "ink_soft_sobre_papel": 8.63, "muted_sobre_peor_gradiente": 5.04,
+    "dim_sobre_peor_gradiente": 4.60, "coral_sobre_papel_texto_grande": 4.29,
+    "boton_marfil_sobre_coral_soft": 7.13, "cuerpo_historia_sobre_terracota": [4.97, 5.82],
+    "etiqueta_historia": 4.61, "indice_historia": 4.59, "pie_historia": 5.03,
+    "nota": "relaciones calculadas por luminancia relativa; texto normal >=4.5:1; el coral de portada solo se usa en texto grande"
+  },
+  "impeccable_detector": {
+    "antes": 59, "despues": 23,
+    "corregido": ["texto funcional <11px", "contraste de botones y etiquetas", "eyebrow sobre titular", "sombra dura", "dark-glow heredado de boton"],
+    "restantes_no_bloqueantes": "13 avisos tiny-text de metadatos a 11px, 3 cramped-padding en secciones planas sin caja, 3 overused-font + 1 italic-serif-display por la direccion editorial pedida, 1 nested-cards, 1 cream-palette (pin del usuario), 1 residuo de glow en CSS base sobrescrito"
+  },
+  "rendimiento": {
+    "fps_portada_reposo_observado": 56, "fps_borde_reposo_observado": 46,
+    "rango_observado": "45 a 56 fps durante reposo en headless; variable segun carga del sistema",
+    "llamadas_dibujo_portada": 228, "triangulos_portada": 69222, "geometries": 191,
+    "nota": "medicion Edge headless con GPU; no es una garantia para cualquier equipo"
+  },
+  "capturas": ["01-portada.png", "02-niveles.png", "03-perimetro.png", "04-nucleo.png", "05-borde.png", "06-bom.png", "07-modal-bom.png", "08-movil.png", "contact-sheet.png"]
+}

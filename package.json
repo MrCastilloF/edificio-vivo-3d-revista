@@ -1,0 +1,12 @@
+{
+  "name": "edificio-vivo-3d-revista",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EDIFICIO VIVO · Edición Revista 3D: rediseño editorial autocontenido y anonimizado del BOM completo de un edificio conectado de cuatro niveles con Fortinet.",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "open": "node serve.mjs --open",
+    "verify": "node scripts/verificar.mjs"
+  }
+}
