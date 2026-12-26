@@ -135,6 +135,7 @@ También funciona con `python -m http.server 4173` dentro de la carpeta. Debe se
 - `npm run verify`: **104 verificaciones OK, 0 fallos** (BOM, GLB, fuentes, capturas, autocontenido, privacidad).
 - QA real con **Edge 159 headless + CDP** a 1440×900 y 390×844: **24/24** checks, 0 errores JS, 0 de consola,
   0 peticiones fallidas. Cubre piso, slider, 3 toggles, teclado, modal BOM, hotspot, autoplay/pausa y móvil.
+- QA contra la **URL publicada**: **9/9**, con fuentes y tema cargados, etapas Perímetro/Borde/BOM, modal y móvil.
 - Responsive medido a **1440, 1280, 1024, 768, 390 y 320 px**: sin scroll horizontal ni titular recortado.
 - Contraste AA verificado en texto normal. El detector Impeccable quedó en 23 avisos no bloqueantes:
   metadatos de 11 px, paneles planos deliberados, la serif itálica y la paleta crema pedidas por el usuario,

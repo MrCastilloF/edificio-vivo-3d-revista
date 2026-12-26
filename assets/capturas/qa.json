@@ -15,6 +15,12 @@
     "recursos_remotos": 0,
     "fuentes_locales": "Bricolage Grotesque + Instrument Serif + Atkinson Hyperlegible Next, WOFF2 servidos localmente"
   },
+  "qa_live_github_pages": {
+    "ok": true, "checks_ok": 9, "checks_total": 9, "fallos": 0,
+    "url": "https://mrcastillof.github.io/edificio-vivo-3d-revista/",
+    "verificado": ["titulo y fuentes locales", "4 pisos y 6 etapas", "tema terracota aplicado", "etapas Perimetro, Borde y BOM", "modal BOM 9 filas sin precios", "movil 390 sin overflow", "cero errores JS/consola/peticiones"],
+    "archivos_identicos_al_build_local": ["index.html", "revista.css", "app.js", "datos.js", "assets/fonts/bricolage-grotesque-latin.woff2", "assets/modelo/edificio.glb", "assets/capturas/01-portada.png", "assets/capturas/qa.json"]
+  },
   "responsive": {
     "viewports_probados": ["1440x900", "1280x800", "1024x768", "768x1024", "390x844", "320x700"],
     "overflow_horizontal": false, "titular_recortado": false,
